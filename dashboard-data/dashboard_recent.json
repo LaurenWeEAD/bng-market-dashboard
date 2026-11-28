@@ -1,5 +1,14 @@
 [
   {
+    "code": "BGS-191026001",
+    "title": "Biodiversity gain site",
+    "lpa": "Ribble Valley LPA",
+    "nca": "",
+    "lnrs": "Lancashire",
+    "gainSiteSizeHa": 18.15,
+    "first_seen_date": "2026-11-28"
+  },
+  {
     "code": "BGS-041126003",
     "title": "Biodiversity gain site",
     "lpa": "St. Helens LPA",
@@ -63,84 +72,102 @@
     "first_seen_date": "2026-11-19"
   },
   {
-    "code": "BGS-201225001",
+    "code": "BGS-301025002",
     "title": "Biodiversity gain site",
-    "lpa": "Newark and Sherwood LPA",
+    "lpa": "Bath and North East Somerset LPA",
     "nca": "",
-    "lnrs": "Nottinghamshire and Nottingham",
-    "gainSiteSizeHa": 60.88,
+    "lnrs": "West of England",
+    "gainSiteSizeHa": 78.91,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-070426001",
+    "code": "BGS-110425001",
     "title": "Biodiversity gain site",
-    "lpa": "Kirklees LPA",
+    "lpa": "Bedford LPA",
     "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 25.6,
+    "lnrs": "Bedfordshire",
+    "gainSiteSizeHa": 18.21,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-260226001",
+    "code": "BGS-040425001",
     "title": "Biodiversity gain site",
-    "lpa": "Cheshire West and Chester LPA",
-    "nca": "",
-    "lnrs": "Cheshire",
-    "gainSiteSizeHa": 74.73,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-140526003",
-    "title": "Biodiversity gain site",
-    "lpa": "Wiltshire LPA",
-    "nca": "",
-    "lnrs": "Wiltshire and Swindon",
-    "gainSiteSizeHa": 55.57,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-130126001",
-    "title": "Biodiversity gain site",
-    "lpa": "Blaby LPA",
+    "lpa": "Charnwood LPA",
     "nca": "",
     "lnrs": "Leicestershire, Leicester and Rutland",
-    "gainSiteSizeHa": 6.55,
+    "gainSiteSizeHa": 28.18,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-150626002",
+    "code": "BGS-171224001",
     "title": "Biodiversity gain site",
-    "lpa": "County Durham LPA",
+    "lpa": "Peak District National Park LPA",
     "nca": "",
-    "lnrs": "County Durham",
-    "gainSiteSizeHa": 2.66,
+    "lnrs": "Staffordshire and Stoke-on-Trent",
+    "gainSiteSizeHa": 0.83,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-040924001",
+    "code": "BGS-140826001",
     "title": "Biodiversity gain site",
-    "lpa": "East Lindsey LPA",
+    "lpa": "Tendring LPA",
     "nca": "",
-    "lnrs": "Greater Lincolnshire",
-    "gainSiteSizeHa": 18.75,
+    "lnrs": "Greater Essex",
+    "gainSiteSizeHa": 46.94,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-271025002",
+    "code": "BGS-120526001",
     "title": "Biodiversity gain site",
-    "lpa": "Sevenoaks LPA",
+    "lpa": "Wycombe LPA",
+    "nca": "",
+    "lnrs": "Buckinghamshire and Milton Keynes",
+    "gainSiteSizeHa": 3.95,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-010426003",
+    "title": "Biodiversity gain site",
+    "lpa": "North Warwickshire LPA",
+    "nca": "",
+    "lnrs": "Warwickshire",
+    "gainSiteSizeHa": 8.27,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-030726001",
+    "title": "Biodiversity gain site",
+    "lpa": "Northumberland LPA",
+    "nca": "",
+    "lnrs": "North of Tyne",
+    "gainSiteSizeHa": 0.5,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-021026001",
+    "title": "Biodiversity gain site",
+    "lpa": "Tonbridge and Malling LPA",
     "nca": "",
     "lnrs": "Kent and Medway",
-    "gainSiteSizeHa": 19.56,
+    "gainSiteSizeHa": 13.28,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-151124001",
+    "code": "BGS-020426001",
     "title": "Biodiversity gain site",
-    "lpa": "Elmbridge LPA",
+    "lpa": "East Northamptonshire LPA",
     "nca": "",
-    "lnrs": "Surrey",
-    "gainSiteSizeHa": 15.15,
+    "lnrs": "North Northamptonshire",
+    "gainSiteSizeHa": 20.06,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-221024001",
+    "title": "Biodiversity gain site",
+    "lpa": "North Devon LPA",
+    "nca": "",
+    "lnrs": "Devon",
+    "gainSiteSizeHa": 29.18,
     "first_seen_date": "2026-11-16"
   },
   {
@@ -153,30 +180,39 @@
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-300525001",
+    "code": "BGS-071125001",
     "title": "Biodiversity gain site",
-    "lpa": "Stratford-on-Avon LPA",
+    "lpa": "East Staffordshire LPA",
     "nca": "",
-    "lnrs": "Warwickshire",
-    "gainSiteSizeHa": 19.98,
+    "lnrs": "Staffordshire and Stoke-on-Trent",
+    "gainSiteSizeHa": 53.2,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-281125002",
+    "code": "BGS-080225001",
     "title": "Biodiversity gain site",
-    "lpa": "Somerset West and Taunton LPA",
+    "lpa": "Wealden LPA",
     "nca": "",
-    "lnrs": "Somerset",
-    "gainSiteSizeHa": 17,
+    "lnrs": "East Sussex and Brighton & Hove",
+    "gainSiteSizeHa": 19.67,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-060526001",
+    "code": "BGS-231026003",
     "title": "Biodiversity gain site",
-    "lpa": "Harrogate LPA",
+    "lpa": "Colchester LPA",
     "nca": "",
-    "lnrs": "North Yorkshire and York",
-    "gainSiteSizeHa": 29.96,
+    "lnrs": "Greater Essex",
+    "gainSiteSizeHa": 61.84,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-080925003",
+    "title": "Biodiversity gain site",
+    "lpa": "South Downs National Park LPA",
+    "nca": "",
+    "lnrs": "West Sussex",
+    "gainSiteSizeHa": 63.36,
     "first_seen_date": "2026-11-16"
   },
   {
@@ -186,42 +222,6 @@
     "nca": "",
     "lnrs": "Norfolk",
     "gainSiteSizeHa": 0.01,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-010926001",
-    "title": "Biodiversity gain site",
-    "lpa": "Shropshire LPA",
-    "nca": "",
-    "lnrs": "Shropshire and Telford & Wrekin",
-    "gainSiteSizeHa": 12.08,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-111124001",
-    "title": "Biodiversity gain site",
-    "lpa": "Halton LPA",
-    "nca": "",
-    "lnrs": "Liverpool City Region",
-    "gainSiteSizeHa": 12.42,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-120226002",
-    "title": "Biodiversity gain site",
-    "lpa": "Test Valley LPA",
-    "nca": "",
-    "lnrs": "Hampshire",
-    "gainSiteSizeHa": 20.24,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-150726001",
-    "title": "Biodiversity gain site",
-    "lpa": "South Downs National Park LPA",
-    "nca": "",
-    "lnrs": "West Sussex",
-    "gainSiteSizeHa": 2.21,
     "first_seen_date": "2026-11-16"
   }
 ]
