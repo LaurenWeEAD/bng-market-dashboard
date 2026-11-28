@@ -26497,7 +26497,7 @@
     "authority": "RSK Biocensus, RSK Wilding",
     "sizeHa": 18.15,
     "first_seen_date": "2026-11-28",
-    "record_status": "new",
+    "record_status": "existing",
     "remaining": [
       {
         "habitat": "Grassland - Other neutral grassland",
