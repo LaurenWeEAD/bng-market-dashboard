@@ -3,8 +3,8 @@
     "area": "Somerset",
     "site_count": 18,
     "registered_habitat_hectares": 491.72,
-    "allocated_habitat_area": 15.28,
-    "remaining_habitat_area": 476.44,
+    "allocated_habitat_area": 15.32,
+    "remaining_habitat_area": 476.4,
     "utilisation_percent": 3.1,
     "registered_hedgerow_km": 31.06,
     "registered_watercourse_km": 6.55
@@ -13,9 +13,9 @@
     "area": "Devon",
     "site_count": 16,
     "registered_habitat_hectares": 482.38,
-    "allocated_habitat_area": 21.25,
-    "remaining_habitat_area": 461.14,
-    "utilisation_percent": 4.4,
+    "allocated_habitat_area": 22.34,
+    "remaining_habitat_area": 460.04,
+    "utilisation_percent": 4.6,
     "registered_hedgerow_km": 17.86,
     "registered_watercourse_km": 6.96
   },

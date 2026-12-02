@@ -1,18 +1,10 @@
 [
   {
-    "group": "Other Habitat",
-    "registered_extent": 2.92,
-    "allocated_extent": 0.57,
-    "available_extent": 2.35,
-    "allocated_units": 17.21,
-    "utilisation_percent": 19.5
-  },
-  {
     "group": "Individual Trees",
     "registered_extent": 64.27,
-    "allocated_extent": 11.48,
-    "available_extent": 52.79,
-    "allocated_units": 206.53,
+    "allocated_extent": 11.49,
+    "available_extent": 52.78,
+    "allocated_units": 206.72,
     "utilisation_percent": 17.9
   },
   {
@@ -42,49 +34,57 @@
   {
     "group": "Watercourse",
     "registered_extent": 106.68,
-    "allocated_extent": 11.3,
-    "available_extent": 95.38,
-    "allocated_units": 29.86,
-    "utilisation_percent": 10.6
+    "allocated_extent": 11.38,
+    "available_extent": 95.3,
+    "allocated_units": 30.02,
+    "utilisation_percent": 10.7
   },
   {
     "group": "Grassland",
     "registered_extent": 8284.44,
-    "allocated_extent": 722.63,
-    "available_extent": 7561.81,
-    "allocated_units": 3841.91,
-    "utilisation_percent": 8.7
+    "allocated_extent": 725.03,
+    "available_extent": 7559.41,
+    "allocated_units": 3859.73,
+    "utilisation_percent": 8.8
   },
   {
     "group": "Heathland and Shrub",
     "registered_extent": 1476.62,
-    "allocated_extent": 108.15,
-    "available_extent": 1368.47,
-    "allocated_units": 1640.8,
-    "utilisation_percent": 7.3
+    "allocated_extent": 108.61,
+    "available_extent": 1368.01,
+    "allocated_units": 1644.91,
+    "utilisation_percent": 7.4
   },
   {
     "group": "Woodland and Forest",
     "registered_extent": 1375.21,
-    "allocated_extent": 77.67,
-    "available_extent": 1297.54,
-    "allocated_units": 534.5,
-    "utilisation_percent": 5.6
+    "allocated_extent": 78.98,
+    "available_extent": 1296.23,
+    "allocated_units": 536.52,
+    "utilisation_percent": 5.7
   },
   {
     "group": "Hedgerow",
     "registered_extent": 431.46,
-    "allocated_extent": 12.76,
-    "available_extent": 418.7,
-    "allocated_units": 69.03,
+    "allocated_extent": 12.92,
+    "available_extent": 418.54,
+    "allocated_units": 69.33,
     "utilisation_percent": 3
   },
   {
+    "group": "Other Habitat",
+    "registered_extent": 40.52,
+    "allocated_extent": 0.57,
+    "available_extent": 39.95,
+    "allocated_units": 17.21,
+    "utilisation_percent": 1.4
+  },
+  {
     "group": "Wetland",
-    "registered_extent": 321.15,
-    "allocated_extent": 4.09,
-    "available_extent": 317.06,
-    "allocated_units": 31.38,
+    "registered_extent": 327.36,
+    "allocated_extent": 4.27,
+    "available_extent": 323.09,
+    "allocated_units": 31.74,
     "utilisation_percent": 1.3
   },
   {
