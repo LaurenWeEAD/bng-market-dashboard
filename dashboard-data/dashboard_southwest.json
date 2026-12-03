@@ -13,9 +13,9 @@
     "area": "Devon",
     "site_count": 16,
     "registered_habitat_hectares": 482.38,
-    "allocated_habitat_area": 22.34,
-    "remaining_habitat_area": 460.04,
-    "utilisation_percent": 4.6,
+    "allocated_habitat_area": 22.58,
+    "remaining_habitat_area": 459.81,
+    "utilisation_percent": 4.7,
     "registered_hedgerow_km": 17.86,
     "registered_watercourse_km": 6.96
   },
@@ -33,9 +33,9 @@
     "area": "Dorset",
     "site_count": 4,
     "registered_habitat_hectares": 199.69,
-    "allocated_habitat_area": 13.44,
-    "remaining_habitat_area": 186.26,
-    "utilisation_percent": 6.7,
+    "allocated_habitat_area": 13.49,
+    "remaining_habitat_area": 186.2,
+    "utilisation_percent": 6.8,
     "registered_hedgerow_km": 1.82,
     "registered_watercourse_km": 1.98
   }
