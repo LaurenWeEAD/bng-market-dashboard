@@ -2,16 +2,16 @@
   {
     "group": "Individual Trees",
     "registered_extent": 64.27,
-    "allocated_extent": 11.51,
-    "available_extent": 52.76,
-    "allocated_units": 206.81,
-    "utilisation_percent": 17.9
+    "allocated_extent": 11.54,
+    "available_extent": 52.73,
+    "allocated_units": 207.93,
+    "utilisation_percent": 18
   },
   {
     "group": "Lakes and Ponds",
     "registered_extent": 68.35,
-    "allocated_extent": 8.92,
-    "available_extent": 59.43,
+    "allocated_extent": 8.93,
+    "available_extent": 59.42,
     "allocated_units": 389.55,
     "utilisation_percent": 13.1
   },
@@ -41,35 +41,35 @@
   },
   {
     "group": "Grassland",
-    "registered_extent": 8284.44,
-    "allocated_extent": 731.51,
-    "available_extent": 7552.93,
-    "allocated_units": 3900.69,
-    "utilisation_percent": 8.8
+    "registered_extent": 8345.88,
+    "allocated_extent": 729.71,
+    "available_extent": 7616.17,
+    "allocated_units": 3905.04,
+    "utilisation_percent": 8.7
   },
   {
     "group": "Heathland and Shrub",
     "registered_extent": 1476.62,
-    "allocated_extent": 109.33,
-    "available_extent": 1367.29,
-    "allocated_units": 1650.96,
-    "utilisation_percent": 7.4
+    "allocated_extent": 111.81,
+    "available_extent": 1364.81,
+    "allocated_units": 1674.33,
+    "utilisation_percent": 7.6
   },
   {
     "group": "Woodland and Forest",
     "registered_extent": 1375.21,
-    "allocated_extent": 78.98,
-    "available_extent": 1296.23,
-    "allocated_units": 536.52,
-    "utilisation_percent": 5.7
+    "allocated_extent": 79.12,
+    "available_extent": 1296.09,
+    "allocated_units": 536.88,
+    "utilisation_percent": 5.8
   },
   {
     "group": "Hedgerow",
-    "registered_extent": 431.46,
-    "allocated_extent": 13.64,
-    "available_extent": 417.82,
-    "allocated_units": 74.72,
-    "utilisation_percent": 3.2
+    "registered_extent": 433.72,
+    "allocated_extent": 13.65,
+    "available_extent": 420.07,
+    "allocated_units": 74.78,
+    "utilisation_percent": 3.1
   },
   {
     "group": "Other Habitat",
