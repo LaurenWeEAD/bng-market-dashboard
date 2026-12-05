@@ -9,11 +9,11 @@
   },
   {
     "group": "Lakes and Ponds",
-    "registered_extent": 68.35,
+    "registered_extent": 68.48,
     "allocated_extent": 8.93,
-    "available_extent": 59.42,
+    "available_extent": 59.55,
     "allocated_units": 389.55,
-    "utilisation_percent": 13.1
+    "utilisation_percent": 13
   },
   {
     "group": "Urban",
@@ -41,18 +41,18 @@
   },
   {
     "group": "Grassland",
-    "registered_extent": 8345.88,
-    "allocated_extent": 729.71,
-    "available_extent": 7616.17,
-    "allocated_units": 3905.04,
-    "utilisation_percent": 8.7
+    "registered_extent": 8358.15,
+    "allocated_extent": 732.8,
+    "available_extent": 7625.35,
+    "allocated_units": 3925.1,
+    "utilisation_percent": 8.8
   },
   {
     "group": "Heathland and Shrub",
-    "registered_extent": 1476.62,
-    "allocated_extent": 111.81,
-    "available_extent": 1364.81,
-    "allocated_units": 1674.33,
+    "registered_extent": 1478.53,
+    "allocated_extent": 112.69,
+    "available_extent": 1365.84,
+    "allocated_units": 1692.89,
     "utilisation_percent": 7.6
   },
   {
@@ -66,10 +66,10 @@
   {
     "group": "Hedgerow",
     "registered_extent": 433.72,
-    "allocated_extent": 13.65,
-    "available_extent": 420.07,
-    "allocated_units": 74.78,
-    "utilisation_percent": 3.1
+    "allocated_extent": 13.81,
+    "available_extent": 419.91,
+    "allocated_units": 75.45,
+    "utilisation_percent": 3.2
   },
   {
     "group": "Other Habitat",
