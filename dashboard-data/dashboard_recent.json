@@ -1,5 +1,23 @@
 [
   {
+    "code": "BGS-201126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Darlington LPA",
+    "nca": "",
+    "lnrs": "Tees Valley",
+    "gainSiteSizeHa": 16.5,
+    "first_seen_date": "2026-12-08"
+  },
+  {
+    "code": "BGS-211026001",
+    "title": "Biodiversity gain site",
+    "lpa": "Central Bedfordshire LPA",
+    "nca": "",
+    "lnrs": "Bedfordshire",
+    "gainSiteSizeHa": 47.75,
+    "first_seen_date": "2026-12-08"
+  },
+  {
     "code": "BGS-201026002",
     "title": "Biodiversity gain site",
     "lpa": "New Forest National Park LPA",
@@ -72,21 +90,21 @@
     "first_seen_date": "2026-11-20"
   },
   {
-    "code": "BGS-201026001",
-    "title": "Biodiversity gain site",
-    "lpa": "Wakefield LPA",
-    "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 9.78,
-    "first_seen_date": "2026-11-19"
-  },
-  {
     "code": "BGS-031126001",
     "title": "Biodiversity gain site",
     "lpa": "Chichester LPA",
     "nca": "",
     "lnrs": "West Sussex",
     "gainSiteSizeHa": 3.08,
+    "first_seen_date": "2026-11-19"
+  },
+  {
+    "code": "BGS-201026001",
+    "title": "Biodiversity gain site",
+    "lpa": "Wakefield LPA",
+    "nca": "",
+    "lnrs": "West Yorkshire",
+    "gainSiteSizeHa": 9.78,
     "first_seen_date": "2026-11-19"
   },
   {
@@ -99,12 +117,57 @@
     "first_seen_date": "2026-11-19"
   },
   {
-    "code": "BGS-300426001",
+    "code": "BGS-190626002",
     "title": "Biodiversity gain site",
-    "lpa": "Lichfield LPA",
+    "lpa": "Chiltern LPA",
     "nca": "",
-    "lnrs": "Staffordshire and Stoke-on-Trent",
-    "gainSiteSizeHa": 3.67,
+    "lnrs": "Buckinghamshire and Milton Keynes",
+    "gainSiteSizeHa": 71.82,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-010926001",
+    "title": "Biodiversity gain site",
+    "lpa": "Shropshire LPA",
+    "nca": "",
+    "lnrs": "Shropshire and Telford & Wrekin",
+    "gainSiteSizeHa": 12.08,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-260126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Cotswold LPA",
+    "nca": "",
+    "lnrs": "Gloucestershire",
+    "gainSiteSizeHa": 15.85,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-150426002",
+    "title": "Biodiversity gain site",
+    "lpa": "Blackburn with Darwen LPA",
+    "nca": "",
+    "lnrs": "Lancashire",
+    "gainSiteSizeHa": 22.05,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-010825001",
+    "title": "Biodiversity gain site",
+    "lpa": "Hertsmere LPA",
+    "nca": "",
+    "lnrs": "Hertfordshire",
+    "gainSiteSizeHa": 44.64,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-050924001",
+    "title": "Biodiversity gain site",
+    "lpa": "South Cambridgeshire LPA",
+    "nca": "",
+    "lnrs": "Cambridgeshire and Peterborough",
+    "gainSiteSizeHa": 7.59,
     "first_seen_date": "2026-11-16"
   },
   {
@@ -117,111 +180,48 @@
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-280826002",
+    "code": "BGS-060226001",
     "title": "Biodiversity gain site",
-    "lpa": "Leeds LPA",
+    "lpa": "North Norfolk LPA",
     "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 17.3,
+    "lnrs": "Norfolk",
+    "gainSiteSizeHa": 0.55,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-061125001",
+    "code": "BGS-241025001",
     "title": "Biodiversity gain site",
-    "lpa": "Hambleton LPA",
+    "lpa": "East Northamptonshire LPA",
     "nca": "",
-    "lnrs": "North Yorkshire and York",
-    "gainSiteSizeHa": 11.8,
+    "lnrs": "North Northamptonshire",
+    "gainSiteSizeHa": 28.68,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-090326001",
+    "code": "BGS-210726003",
     "title": "Biodiversity gain site",
-    "lpa": "Cornwall LPA",
+    "lpa": "Eastleigh LPA",
     "nca": "",
-    "lnrs": "Cornwall and the Isles of Scilly",
-    "gainSiteSizeHa": 13.12,
+    "lnrs": "Hampshire",
+    "gainSiteSizeHa": 23.38,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-161025001",
+    "code": "BGS-090126002",
     "title": "Biodiversity gain site",
-    "lpa": "Tendring LPA",
+    "lpa": "East Northamptonshire LPA",
     "nca": "",
-    "lnrs": "Greater Essex",
-    "gainSiteSizeHa": 19.02,
+    "lnrs": "North Northamptonshire",
+    "gainSiteSizeHa": 131.64,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-301025002",
+    "code": "BGS-040425001",
     "title": "Biodiversity gain site",
-    "lpa": "Bath and North East Somerset LPA",
+    "lpa": "Charnwood LPA",
     "nca": "",
-    "lnrs": "West of England",
-    "gainSiteSizeHa": 78.91,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-281124001",
-    "title": "Biodiversity gain site",
-    "lpa": "Bath and North East Somerset LPA",
-    "nca": "",
-    "lnrs": "West of England",
-    "gainSiteSizeHa": 70,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-110826002",
-    "title": "Biodiversity gain site",
-    "lpa": "Selby LPA",
-    "nca": "",
-    "lnrs": "North Yorkshire and York",
-    "gainSiteSizeHa": 21.13,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-180526001",
-    "title": "Biodiversity gain site",
-    "lpa": "Amber Valley LPA",
-    "nca": "",
-    "lnrs": "Derbyshire",
-    "gainSiteSizeHa": 15.9,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-260326001",
-    "title": "Biodiversity gain site",
-    "lpa": "Ashford LPA",
-    "nca": "",
-    "lnrs": "Kent and Medway",
-    "gainSiteSizeHa": 28.63,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-290825001",
-    "title": "Biodiversity gain site",
-    "lpa": "West Berkshire LPA",
-    "nca": "",
-    "lnrs": "Berkshire",
-    "gainSiteSizeHa": 48.35,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-280225001",
-    "title": "Biodiversity gain site",
-    "lpa": "Wealden LPA",
-    "nca": "",
-    "lnrs": "East Sussex and Brighton & Hove",
-    "gainSiteSizeHa": 21.05,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-010825001",
-    "title": "Biodiversity gain site",
-    "lpa": "Hertsmere LPA",
-    "nca": "",
-    "lnrs": "Hertfordshire",
-    "gainSiteSizeHa": 44.64,
+    "lnrs": "Leicestershire, Leicester and Rutland",
+    "gainSiteSizeHa": 28.18,
     "first_seen_date": "2026-11-16"
   }
 ]
