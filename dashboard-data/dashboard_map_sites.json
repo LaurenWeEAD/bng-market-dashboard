@@ -12358,7 +12358,7 @@
     "authority": "Darlington LPA",
     "sizeHa": 16.5,
     "first_seen_date": "2026-12-08",
-    "record_status": "new",
+    "record_status": "existing",
     "remaining": [
       {
         "habitat": "Grassland - Other neutral grassland",
@@ -16954,7 +16954,7 @@
     "authority": "Central Bedfordshire LPA",
     "sizeHa": 47.75,
     "first_seen_date": "2026-12-08",
-    "record_status": "new",
+    "record_status": "existing",
     "remaining": [
       {
         "habitat": "Lakes - Ponds (non-priority habitat)",
