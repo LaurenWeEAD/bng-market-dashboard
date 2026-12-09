@@ -18,8 +18,8 @@
   {
     "group": "Lakes and Ponds",
     "registered_extent": 70.77,
-    "allocated_extent": 8.92,
-    "available_extent": 61.85,
+    "allocated_extent": 8.93,
+    "available_extent": 61.84,
     "allocated_units": 389.55,
     "utilisation_percent": 12.6
   },
@@ -42,34 +42,42 @@
   {
     "group": "Grassland",
     "registered_extent": 8399.39,
-    "allocated_extent": 738.82,
-    "available_extent": 7660.57,
-    "allocated_units": 3960.29,
+    "allocated_extent": 740.98,
+    "available_extent": 7658.41,
+    "allocated_units": 3969.92,
     "utilisation_percent": 8.8
   },
   {
     "group": "Heathland and Shrub",
     "registered_extent": 1488.21,
-    "allocated_extent": 113.67,
-    "available_extent": 1374.54,
-    "allocated_units": 1709.45,
+    "allocated_extent": 113.73,
+    "available_extent": 1374.48,
+    "allocated_units": 1709.92,
     "utilisation_percent": 7.6
   },
   {
     "group": "Woodland and Forest",
     "registered_extent": 1384.6,
-    "allocated_extent": 79.12,
-    "available_extent": 1305.48,
-    "allocated_units": 536.88,
+    "allocated_extent": 79.13,
+    "available_extent": 1305.47,
+    "allocated_units": 537.52,
     "utilisation_percent": 5.7
   },
   {
     "group": "Hedgerow",
     "registered_extent": 436.1,
-    "allocated_extent": 14.01,
-    "available_extent": 422.09,
-    "allocated_units": 76.67,
+    "allocated_extent": 14.02,
+    "available_extent": 422.08,
+    "allocated_units": 76.68,
     "utilisation_percent": 3.2
+  },
+  {
+    "group": "Wetland",
+    "registered_extent": 327.36,
+    "allocated_extent": 4.62,
+    "available_extent": 322.74,
+    "allocated_units": 32.79,
+    "utilisation_percent": 1.4
   },
   {
     "group": "Other Habitat",
@@ -78,14 +86,6 @@
     "available_extent": 39.95,
     "allocated_units": 17.21,
     "utilisation_percent": 1.4
-  },
-  {
-    "group": "Wetland",
-    "registered_extent": 327.36,
-    "allocated_extent": 4.4,
-    "available_extent": 322.96,
-    "allocated_units": 31.99,
-    "utilisation_percent": 1.3
   },
   {
     "group": "Cropland",
