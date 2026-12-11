@@ -2,10 +2,10 @@
   {
     "group": "Individual Trees",
     "registered_extent": 65.14,
-    "allocated_extent": 11.54,
-    "available_extent": 53.6,
-    "allocated_units": 207.93,
-    "utilisation_percent": 17.7
+    "allocated_extent": 11.64,
+    "available_extent": 53.5,
+    "allocated_units": 213.33,
+    "utilisation_percent": 17.9
   },
   {
     "group": "Urban",
@@ -18,8 +18,8 @@
   {
     "group": "Lakes and Ponds",
     "registered_extent": 71.47,
-    "allocated_extent": 8.93,
-    "available_extent": 62.54,
+    "allocated_extent": 8.92,
+    "available_extent": 62.55,
     "allocated_units": 389.55,
     "utilisation_percent": 12.5
   },
@@ -42,33 +42,33 @@
   {
     "group": "Grassland",
     "registered_extent": 8504.04,
-    "allocated_extent": 741.27,
-    "available_extent": 7762.77,
-    "allocated_units": 3972.21,
+    "allocated_extent": 743.7,
+    "available_extent": 7760.34,
+    "allocated_units": 3984.32,
     "utilisation_percent": 8.7
   },
   {
     "group": "Heathland and Shrub",
     "registered_extent": 1513.34,
-    "allocated_extent": 113.75,
-    "available_extent": 1399.59,
-    "allocated_units": 1710.02,
+    "allocated_extent": 113.77,
+    "available_extent": 1399.57,
+    "allocated_units": 1710.06,
     "utilisation_percent": 7.5
   },
   {
     "group": "Woodland and Forest",
-    "registered_extent": 1388.83,
-    "allocated_extent": 79.13,
-    "available_extent": 1309.7,
-    "allocated_units": 537.52,
-    "utilisation_percent": 5.7
+    "registered_extent": 1390.67,
+    "allocated_extent": 81.1,
+    "available_extent": 1309.57,
+    "allocated_units": 546.15,
+    "utilisation_percent": 5.8
   },
   {
     "group": "Hedgerow",
     "registered_extent": 439.71,
-    "allocated_extent": 14.02,
-    "available_extent": 425.69,
-    "allocated_units": 76.7,
+    "allocated_extent": 14.03,
+    "available_extent": 425.68,
+    "allocated_units": 76.77,
     "utilisation_percent": 3.2
   },
   {

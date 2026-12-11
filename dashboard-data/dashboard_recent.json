@@ -1,20 +1,11 @@
 [
   {
-    "code": "BGS-191126001",
+    "code": "BGS-241126002",
     "title": "Biodiversity gain site",
-    "lpa": "Rugby LPA",
+    "lpa": "Wiltshire LPA",
     "nca": "",
-    "lnrs": "Warwickshire",
-    "gainSiteSizeHa": 38.35,
-    "first_seen_date": "2026-12-11"
-  },
-  {
-    "code": "BGS-171026001",
-    "title": "Biodiversity gain site",
-    "lpa": "Mendip LPA",
-    "nca": "",
-    "lnrs": "Somerset",
-    "gainSiteSizeHa": 40.19,
+    "lnrs": "Wiltshire and Swindon",
+    "gainSiteSizeHa": 36,
     "first_seen_date": "2026-12-11"
   },
   {
@@ -27,15 +18,6 @@
     "first_seen_date": "2026-12-11"
   },
   {
-    "code": "BGS-241126002",
-    "title": "Biodiversity gain site",
-    "lpa": "Wiltshire LPA",
-    "nca": "",
-    "lnrs": "Wiltshire and Swindon",
-    "gainSiteSizeHa": 36,
-    "first_seen_date": "2026-12-11"
-  },
-  {
     "code": "BGS-231126001",
     "title": "Biodiversity gain site",
     "lpa": "County Durham LPA",
@@ -45,13 +27,31 @@
     "first_seen_date": "2026-12-11"
   },
   {
-    "code": "BGS-201126001",
+    "code": "BGS-171026001",
     "title": "Biodiversity gain site",
-    "lpa": "Darlington LPA",
+    "lpa": "Mendip LPA",
     "nca": "",
-    "lnrs": "Tees Valley",
-    "gainSiteSizeHa": 16.5,
-    "first_seen_date": "2026-12-08"
+    "lnrs": "Somerset",
+    "gainSiteSizeHa": 40.19,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-131126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Surrey Heath LPA",
+    "nca": "",
+    "lnrs": "Surrey",
+    "gainSiteSizeHa": 1.84,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-191126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Rugby LPA",
+    "nca": "",
+    "lnrs": "Warwickshire",
+    "gainSiteSizeHa": 38.35,
+    "first_seen_date": "2026-12-11"
   },
   {
     "code": "BGS-211026001",
@@ -60,6 +60,15 @@
     "nca": "",
     "lnrs": "Bedfordshire",
     "gainSiteSizeHa": 47.75,
+    "first_seen_date": "2026-12-08"
+  },
+  {
+    "code": "BGS-201126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Darlington LPA",
+    "nca": "",
+    "lnrs": "Tees Valley",
+    "gainSiteSizeHa": 16.5,
     "first_seen_date": "2026-12-08"
   },
   {
@@ -135,15 +144,6 @@
     "first_seen_date": "2026-11-20"
   },
   {
-    "code": "BGS-090626001",
-    "title": "Biodiversity gain site",
-    "lpa": "Exmoor National Park LPA",
-    "nca": "",
-    "lnrs": "Somerset",
-    "gainSiteSizeHa": 27.57,
-    "first_seen_date": "2026-11-19"
-  },
-  {
     "code": "BGS-201026001",
     "title": "Biodiversity gain site",
     "lpa": "Wakefield LPA",
@@ -162,22 +162,13 @@
     "first_seen_date": "2026-11-19"
   },
   {
-    "code": "BGS-180626002",
+    "code": "BGS-090626001",
     "title": "Biodiversity gain site",
-    "lpa": "Peak District National Park LPA",
+    "lpa": "Exmoor National Park LPA",
     "nca": "",
-    "lnrs": "Cheshire",
-    "gainSiteSizeHa": 22.7,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-140526003",
-    "title": "Biodiversity gain site",
-    "lpa": "Wiltshire LPA",
-    "nca": "",
-    "lnrs": "Wiltshire and Swindon",
-    "gainSiteSizeHa": 55.57,
-    "first_seen_date": "2026-11-16"
+    "lnrs": "Somerset",
+    "gainSiteSizeHa": 27.57,
+    "first_seen_date": "2026-11-19"
   },
   {
     "code": "BGS-020426001",
@@ -189,39 +180,48 @@
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-290825001",
+    "code": "BGS-260126001",
     "title": "Biodiversity gain site",
-    "lpa": "West Berkshire LPA",
+    "lpa": "Cotswold LPA",
     "nca": "",
-    "lnrs": "Berkshire",
-    "gainSiteSizeHa": 48.35,
+    "lnrs": "Gloucestershire",
+    "gainSiteSizeHa": 15.85,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-230724001",
+    "code": "BGS-040924001",
     "title": "Biodiversity gain site",
-    "lpa": "East Cambridgeshire LPA",
+    "lpa": "East Lindsey LPA",
     "nca": "",
-    "lnrs": "Cambridgeshire and Peterborough",
-    "gainSiteSizeHa": 21.12,
+    "lnrs": "Greater Lincolnshire",
+    "gainSiteSizeHa": 18.75,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-180925001",
+    "code": "BGS-171224001",
     "title": "Biodiversity gain site",
-    "lpa": "Dorset LPA",
+    "lpa": "Peak District National Park LPA",
     "nca": "",
-    "lnrs": "Dorset",
-    "gainSiteSizeHa": 66,
+    "lnrs": "Staffordshire and Stoke-on-Trent",
+    "gainSiteSizeHa": 0.83,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-241025001",
+    "code": "BGS-101024002",
     "title": "Biodiversity gain site",
-    "lpa": "East Northamptonshire LPA",
+    "lpa": "Darlington LPA",
     "nca": "",
-    "lnrs": "North Northamptonshire",
-    "gainSiteSizeHa": 28.68,
+    "lnrs": "Tees Valley",
+    "gainSiteSizeHa": 19.86,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-110826002",
+    "title": "Biodiversity gain site",
+    "lpa": "Selby LPA",
+    "nca": "",
+    "lnrs": "North Yorkshire and York",
+    "gainSiteSizeHa": 21.13,
     "first_seen_date": "2026-11-16"
   }
 ]
