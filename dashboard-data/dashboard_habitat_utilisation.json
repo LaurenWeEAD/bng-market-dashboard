@@ -1,11 +1,11 @@
 [
   {
     "group": "Individual Trees",
-    "registered_extent": 64.88,
+    "registered_extent": 65.14,
     "allocated_extent": 11.54,
-    "available_extent": 53.34,
+    "available_extent": 53.6,
     "allocated_units": 207.93,
-    "utilisation_percent": 17.8
+    "utilisation_percent": 17.7
   },
   {
     "group": "Urban",
@@ -17,11 +17,11 @@
   },
   {
     "group": "Lakes and Ponds",
-    "registered_extent": 70.77,
+    "registered_extent": 71.47,
     "allocated_extent": 8.93,
-    "available_extent": 61.84,
+    "available_extent": 62.54,
     "allocated_units": 389.55,
-    "utilisation_percent": 12.6
+    "utilisation_percent": 12.5
   },
   {
     "group": "Sparsely Vegetated Land",
@@ -33,42 +33,42 @@
   },
   {
     "group": "Watercourse",
-    "registered_extent": 108.73,
+    "registered_extent": 111.7,
     "allocated_extent": 11.59,
-    "available_extent": 97.14,
+    "available_extent": 100.11,
     "allocated_units": 30.45,
-    "utilisation_percent": 10.7
+    "utilisation_percent": 10.4
   },
   {
     "group": "Grassland",
-    "registered_extent": 8399.39,
-    "allocated_extent": 740.98,
-    "available_extent": 7658.41,
-    "allocated_units": 3969.92,
-    "utilisation_percent": 8.8
+    "registered_extent": 8504.04,
+    "allocated_extent": 741.27,
+    "available_extent": 7762.77,
+    "allocated_units": 3972.21,
+    "utilisation_percent": 8.7
   },
   {
     "group": "Heathland and Shrub",
-    "registered_extent": 1488.21,
-    "allocated_extent": 113.73,
-    "available_extent": 1374.48,
-    "allocated_units": 1709.92,
-    "utilisation_percent": 7.6
+    "registered_extent": 1513.34,
+    "allocated_extent": 113.75,
+    "available_extent": 1399.59,
+    "allocated_units": 1710.02,
+    "utilisation_percent": 7.5
   },
   {
     "group": "Woodland and Forest",
-    "registered_extent": 1384.6,
+    "registered_extent": 1388.83,
     "allocated_extent": 79.13,
-    "available_extent": 1305.47,
+    "available_extent": 1309.7,
     "allocated_units": 537.52,
     "utilisation_percent": 5.7
   },
   {
     "group": "Hedgerow",
-    "registered_extent": 436.1,
+    "registered_extent": 439.71,
     "allocated_extent": 14.02,
-    "available_extent": 422.08,
-    "allocated_units": 76.68,
+    "available_extent": 425.69,
+    "allocated_units": 76.7,
     "utilisation_percent": 3.2
   },
   {

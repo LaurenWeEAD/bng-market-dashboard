@@ -1,5 +1,50 @@
 [
   {
+    "code": "BGS-191126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Rugby LPA",
+    "nca": "",
+    "lnrs": "Warwickshire",
+    "gainSiteSizeHa": 38.35,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-171026001",
+    "title": "Biodiversity gain site",
+    "lpa": "Mendip LPA",
+    "nca": "",
+    "lnrs": "Somerset",
+    "gainSiteSizeHa": 40.19,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-210726001",
+    "title": "Biodiversity gain site",
+    "lpa": "South Hams LPA",
+    "nca": "",
+    "lnrs": "Devon",
+    "gainSiteSizeHa": 17.64,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-241126002",
+    "title": "Biodiversity gain site",
+    "lpa": "Wiltshire LPA",
+    "nca": "",
+    "lnrs": "Wiltshire and Swindon",
+    "gainSiteSizeHa": 36,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-231126001",
+    "title": "Biodiversity gain site",
+    "lpa": "County Durham LPA",
+    "nca": "",
+    "lnrs": "County Durham",
+    "gainSiteSizeHa": 6.04,
+    "first_seen_date": "2026-12-11"
+  },
+  {
     "code": "BGS-201126001",
     "title": "Biodiversity gain site",
     "lpa": "Darlington LPA",
@@ -90,21 +135,21 @@
     "first_seen_date": "2026-11-20"
   },
   {
-    "code": "BGS-201026001",
-    "title": "Biodiversity gain site",
-    "lpa": "Wakefield LPA",
-    "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 9.78,
-    "first_seen_date": "2026-11-19"
-  },
-  {
     "code": "BGS-090626001",
     "title": "Biodiversity gain site",
     "lpa": "Exmoor National Park LPA",
     "nca": "",
     "lnrs": "Somerset",
     "gainSiteSizeHa": 27.57,
+    "first_seen_date": "2026-11-19"
+  },
+  {
+    "code": "BGS-201026001",
+    "title": "Biodiversity gain site",
+    "lpa": "Wakefield LPA",
+    "nca": "",
+    "lnrs": "West Yorkshire",
+    "gainSiteSizeHa": 9.78,
     "first_seen_date": "2026-11-19"
   },
   {
@@ -117,66 +162,57 @@
     "first_seen_date": "2026-11-19"
   },
   {
-    "code": "BGS-100926002",
+    "code": "BGS-180626002",
     "title": "Biodiversity gain site",
-    "lpa": "Dacorum LPA",
-    "nca": "",
-    "lnrs": "Hertfordshire",
-    "gainSiteSizeHa": 64.55,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-050924001",
-    "title": "Biodiversity gain site",
-    "lpa": "South Cambridgeshire LPA",
-    "nca": "",
-    "lnrs": "Cambridgeshire and Peterborough",
-    "gainSiteSizeHa": 7.59,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-260226001",
-    "title": "Biodiversity gain site",
-    "lpa": "Cheshire West and Chester LPA",
+    "lpa": "Peak District National Park LPA",
     "nca": "",
     "lnrs": "Cheshire",
-    "gainSiteSizeHa": 74.73,
+    "gainSiteSizeHa": 22.7,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-280225001",
+    "code": "BGS-140526003",
     "title": "Biodiversity gain site",
-    "lpa": "Wealden LPA",
+    "lpa": "Wiltshire LPA",
     "nca": "",
-    "lnrs": "East Sussex and Brighton & Hove",
-    "gainSiteSizeHa": 21.05,
+    "lnrs": "Wiltshire and Swindon",
+    "gainSiteSizeHa": 55.57,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-250425001",
+    "code": "BGS-020426001",
     "title": "Biodiversity gain site",
-    "lpa": "Rother LPA",
+    "lpa": "East Northamptonshire LPA",
     "nca": "",
-    "lnrs": "East Sussex and Brighton & Hove",
-    "gainSiteSizeHa": 12.08,
+    "lnrs": "North Northamptonshire",
+    "gainSiteSizeHa": 20.06,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-201225001",
+    "code": "BGS-290825001",
     "title": "Biodiversity gain site",
-    "lpa": "Newark and Sherwood LPA",
+    "lpa": "West Berkshire LPA",
     "nca": "",
-    "lnrs": "Nottinghamshire and Nottingham",
-    "gainSiteSizeHa": 60.88,
+    "lnrs": "Berkshire",
+    "gainSiteSizeHa": 48.35,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-210726003",
+    "code": "BGS-230724001",
     "title": "Biodiversity gain site",
-    "lpa": "Eastleigh LPA",
+    "lpa": "East Cambridgeshire LPA",
     "nca": "",
-    "lnrs": "Hampshire",
-    "gainSiteSizeHa": 23.38,
+    "lnrs": "Cambridgeshire and Peterborough",
+    "gainSiteSizeHa": 21.12,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-180925001",
+    "title": "Biodiversity gain site",
+    "lpa": "Dorset LPA",
+    "nca": "",
+    "lnrs": "Dorset",
+    "gainSiteSizeHa": 66,
     "first_seen_date": "2026-11-16"
   },
   {
@@ -186,42 +222,6 @@
     "nca": "",
     "lnrs": "North Northamptonshire",
     "gainSiteSizeHa": 28.68,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-010426003",
-    "title": "Biodiversity gain site",
-    "lpa": "North Warwickshire LPA",
-    "nca": "",
-    "lnrs": "Warwickshire",
-    "gainSiteSizeHa": 8.27,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-150726001",
-    "title": "Biodiversity gain site",
-    "lpa": "South Downs National Park LPA",
-    "nca": "",
-    "lnrs": "West Sussex",
-    "gainSiteSizeHa": 2.21,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-030726001",
-    "title": "Biodiversity gain site",
-    "lpa": "Northumberland LPA",
-    "nca": "",
-    "lnrs": "North of Tyne",
-    "gainSiteSizeHa": 0.5,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-280826002",
-    "title": "Biodiversity gain site",
-    "lpa": "Leeds LPA",
-    "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 17.3,
     "first_seen_date": "2026-11-16"
   }
 ]
