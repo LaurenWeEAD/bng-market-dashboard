@@ -1,38 +1,11 @@
 [
   {
-    "code": "BGS-191126001",
+    "code": "BGS-210726001",
     "title": "Biodiversity gain site",
-    "lpa": "Rugby LPA",
+    "lpa": "South Hams LPA",
     "nca": "",
-    "lnrs": "Warwickshire",
-    "gainSiteSizeHa": 38.35,
-    "first_seen_date": "2026-12-11"
-  },
-  {
-    "code": "BGS-171026001",
-    "title": "Biodiversity gain site",
-    "lpa": "Mendip LPA",
-    "nca": "",
-    "lnrs": "Somerset",
-    "gainSiteSizeHa": 40.19,
-    "first_seen_date": "2026-12-11"
-  },
-  {
-    "code": "BGS-131126001",
-    "title": "Biodiversity gain site",
-    "lpa": "Surrey Heath LPA",
-    "nca": "",
-    "lnrs": "Surrey",
-    "gainSiteSizeHa": 1.84,
-    "first_seen_date": "2026-12-11"
-  },
-  {
-    "code": "BGS-241126002",
-    "title": "Biodiversity gain site",
-    "lpa": "Wiltshire LPA",
-    "nca": "",
-    "lnrs": "Wiltshire and Swindon",
-    "gainSiteSizeHa": 36,
+    "lnrs": "Devon",
+    "gainSiteSizeHa": 17.64,
     "first_seen_date": "2026-12-11"
   },
   {
@@ -45,12 +18,39 @@
     "first_seen_date": "2026-12-11"
   },
   {
-    "code": "BGS-210726001",
+    "code": "BGS-241126002",
     "title": "Biodiversity gain site",
-    "lpa": "South Hams LPA",
+    "lpa": "Wiltshire LPA",
     "nca": "",
-    "lnrs": "Devon",
-    "gainSiteSizeHa": 17.64,
+    "lnrs": "Wiltshire and Swindon",
+    "gainSiteSizeHa": 36,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-171026001",
+    "title": "Biodiversity gain site",
+    "lpa": "Mendip LPA",
+    "nca": "",
+    "lnrs": "Somerset",
+    "gainSiteSizeHa": 40.19,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-191126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Rugby LPA",
+    "nca": "",
+    "lnrs": "Warwickshire",
+    "gainSiteSizeHa": 38.35,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-131126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Surrey Heath LPA",
+    "nca": "",
+    "lnrs": "Surrey",
+    "gainSiteSizeHa": 1.84,
     "first_seen_date": "2026-12-11"
   },
   {
@@ -144,21 +144,21 @@
     "first_seen_date": "2026-11-20"
   },
   {
-    "code": "BGS-031126001",
-    "title": "Biodiversity gain site",
-    "lpa": "Chichester LPA",
-    "nca": "",
-    "lnrs": "West Sussex",
-    "gainSiteSizeHa": 3.08,
-    "first_seen_date": "2026-11-19"
-  },
-  {
     "code": "BGS-201026001",
     "title": "Biodiversity gain site",
     "lpa": "Wakefield LPA",
     "nca": "",
     "lnrs": "West Yorkshire",
     "gainSiteSizeHa": 9.78,
+    "first_seen_date": "2026-11-19"
+  },
+  {
+    "code": "BGS-031126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Chichester LPA",
+    "nca": "",
+    "lnrs": "West Sussex",
+    "gainSiteSizeHa": 3.08,
     "first_seen_date": "2026-11-19"
   },
   {
@@ -171,57 +171,57 @@
     "first_seen_date": "2026-11-19"
   },
   {
-    "code": "BGS-240326002",
+    "code": "BGS-090326001",
     "title": "Biodiversity gain site",
-    "lpa": "North Norfolk LPA",
+    "lpa": "Cornwall LPA",
+    "nca": "",
+    "lnrs": "Cornwall and the Isles of Scilly",
+    "gainSiteSizeHa": 13.12,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-190726001",
+    "title": "Biodiversity gain site",
+    "lpa": "Herefordshire, County of LPA",
+    "nca": "",
+    "lnrs": "Herefordshire",
+    "gainSiteSizeHa": 13.14,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-100426003",
+    "title": "Biodiversity gain site",
+    "lpa": "Richmondshire LPA",
+    "nca": "",
+    "lnrs": "North Yorkshire and York",
+    "gainSiteSizeHa": 8,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-260625001",
+    "title": "Biodiversity gain site",
+    "lpa": "Middlesbrough LPA",
+    "nca": "",
+    "lnrs": "Tees Valley",
+    "gainSiteSizeHa": 1.25,
+    "first_seen_date": "2026-11-16"
+  },
+  {
+    "code": "BGS-130326002",
+    "title": "Biodiversity gain site",
+    "lpa": "King’s Lynn and West Norfolk LPA",
     "nca": "",
     "lnrs": "Norfolk",
-    "gainSiteSizeHa": 12.66,
+    "gainSiteSizeHa": 34.8,
     "first_seen_date": "2026-11-16"
   },
   {
-    "code": "BGS-080925002",
+    "code": "BGS-160425002",
     "title": "Biodiversity gain site",
-    "lpa": "Breckland LPA",
+    "lpa": "Cheshire East LPA",
     "nca": "",
-    "lnrs": "Norfolk",
-    "gainSiteSizeHa": 0.01,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-090126002",
-    "title": "Biodiversity gain site",
-    "lpa": "East Northamptonshire LPA",
-    "nca": "",
-    "lnrs": "North Northamptonshire",
-    "gainSiteSizeHa": 131.64,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-051124001",
-    "title": "Biodiversity gain site",
-    "lpa": "South Norfolk LPA",
-    "nca": "",
-    "lnrs": "Norfolk",
-    "gainSiteSizeHa": 25.15,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-080925003",
-    "title": "Biodiversity gain site",
-    "lpa": "South Downs National Park LPA",
-    "nca": "",
-    "lnrs": "West Sussex",
-    "gainSiteSizeHa": 63.36,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-281124001",
-    "title": "Biodiversity gain site",
-    "lpa": "Bath and North East Somerset LPA",
-    "nca": "",
-    "lnrs": "West of England",
-    "gainSiteSizeHa": 70,
+    "lnrs": "Cheshire",
+    "gainSiteSizeHa": 28.04,
     "first_seen_date": "2026-11-16"
   }
 ]
