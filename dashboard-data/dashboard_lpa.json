@@ -1,17 +1,9 @@
 [
   {
-    "lpa": "Dartford LPA",
+    "lpa": "Folkestone and Hythe LPA",
     "site_count": 1,
-    "registered_habitat_hectares": 0.21,
-    "allocated_habitat_area": 0.21,
-    "remaining_habitat_area": 0,
-    "utilisation_percent": 100
-  },
-  {
-    "lpa": "Middlesbrough LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 1.29,
-    "allocated_habitat_area": 1.29,
+    "registered_habitat_hectares": 0.19,
+    "allocated_habitat_area": 0.19,
     "remaining_habitat_area": 0,
     "utilisation_percent": 100
   },
@@ -20,22 +12,6 @@
     "site_count": 1,
     "registered_habitat_hectares": 2.56,
     "allocated_habitat_area": 2.56,
-    "remaining_habitat_area": 0,
-    "utilisation_percent": 100
-  },
-  {
-    "lpa": "North York Moors National Park LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 1.41,
-    "allocated_habitat_area": 1.41,
-    "remaining_habitat_area": 0,
-    "utilisation_percent": 100
-  },
-  {
-    "lpa": "Folkestone and Hythe LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 0.19,
-    "allocated_habitat_area": 0.19,
     "remaining_habitat_area": 0,
     "utilisation_percent": 100
   },
@@ -60,6 +36,38 @@
     "site_count": 1,
     "registered_habitat_hectares": 1.04,
     "allocated_habitat_area": 1.04,
+    "remaining_habitat_area": 0,
+    "utilisation_percent": 100
+  },
+  {
+    "lpa": "Middlesbrough LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 1.29,
+    "allocated_habitat_area": 1.29,
+    "remaining_habitat_area": 0,
+    "utilisation_percent": 100
+  },
+  {
+    "lpa": "Dartford LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 0.21,
+    "allocated_habitat_area": 0.21,
+    "remaining_habitat_area": 0,
+    "utilisation_percent": 100
+  },
+  {
+    "lpa": "North York Moors National Park LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 1.41,
+    "allocated_habitat_area": 1.41,
+    "remaining_habitat_area": 0,
+    "utilisation_percent": 100
+  },
+  {
+    "lpa": "Mid Suffolk LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 0.18,
+    "allocated_habitat_area": 0.18,
     "remaining_habitat_area": 0,
     "utilisation_percent": 100
   },
@@ -187,9 +195,9 @@
     "lpa": "Malvern Hills LPA",
     "site_count": 2,
     "registered_habitat_hectares": 21.21,
-    "allocated_habitat_area": 8.48,
-    "remaining_habitat_area": 12.73,
-    "utilisation_percent": 40
+    "allocated_habitat_area": 8.54,
+    "remaining_habitat_area": 12.67,
+    "utilisation_percent": 40.3
   },
   {
     "lpa": "South Norfolk LPA",
@@ -201,19 +209,19 @@
   },
   {
     "lpa": "Northumberland LPA",
-    "site_count": 12,
-    "registered_habitat_hectares": 450.52,
+    "site_count": 13,
+    "registered_habitat_hectares": 457.46,
     "allocated_habitat_area": 158.68,
-    "remaining_habitat_area": 291.84,
-    "utilisation_percent": 35.2
+    "remaining_habitat_area": 298.78,
+    "utilisation_percent": 34.7
   },
   {
     "lpa": "Vale of White Horse LPA",
     "site_count": 3,
     "registered_habitat_hectares": 64.91,
-    "allocated_habitat_area": 20.5,
-    "remaining_habitat_area": 44.41,
-    "utilisation_percent": 31.6
+    "allocated_habitat_area": 20.6,
+    "remaining_habitat_area": 44.3,
+    "utilisation_percent": 31.7
   },
   {
     "lpa": "South Northamptonshire LPA",
@@ -224,12 +232,20 @@
     "utilisation_percent": 28
   },
   {
+    "lpa": "Broadland LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 4.38,
+    "allocated_habitat_area": 1.2,
+    "remaining_habitat_area": 3.18,
+    "utilisation_percent": 27.4
+  },
+  {
     "lpa": "Scarborough LPA",
     "site_count": 2,
     "registered_habitat_hectares": 27.07,
-    "allocated_habitat_area": 7.17,
-    "remaining_habitat_area": 19.91,
-    "utilisation_percent": 26.5
+    "allocated_habitat_area": 7.3,
+    "remaining_habitat_area": 19.78,
+    "utilisation_percent": 26.9
   },
   {
     "lpa": "Bolton LPA",
@@ -402,9 +418,9 @@
   {
     "lpa": "Wakefield LPA",
     "site_count": 3,
-    "registered_habitat_hectares": 33.87,
+    "registered_habitat_hectares": 33.86,
     "allocated_habitat_area": 3.97,
-    "remaining_habitat_area": 29.9,
+    "remaining_habitat_area": 29.89,
     "utilisation_percent": 11.7
   },
   {
@@ -488,6 +504,14 @@
     "utilisation_percent": 9.5
   },
   {
+    "lpa": "South Cambridgeshire LPA",
+    "site_count": 8,
+    "registered_habitat_hectares": 200.68,
+    "allocated_habitat_area": 18.72,
+    "remaining_habitat_area": 181.96,
+    "utilisation_percent": 9.3
+  },
+  {
     "lpa": "Rother LPA",
     "site_count": 1,
     "registered_habitat_hectares": 11.96,
@@ -501,14 +525,6 @@
     "registered_habitat_hectares": 53.79,
     "allocated_habitat_area": 4.91,
     "remaining_habitat_area": 48.88,
-    "utilisation_percent": 9.1
-  },
-  {
-    "lpa": "South Cambridgeshire LPA",
-    "site_count": 8,
-    "registered_habitat_hectares": 200.68,
-    "allocated_habitat_area": 18.3,
-    "remaining_habitat_area": 182.37,
     "utilisation_percent": 9.1
   },
   {
@@ -544,19 +560,19 @@
     "utilisation_percent": 8.2
   },
   {
-    "lpa": "Shropshire LPA",
-    "site_count": 5,
-    "registered_habitat_hectares": 113.15,
-    "allocated_habitat_area": 9.07,
-    "remaining_habitat_area": 104.08,
-    "utilisation_percent": 8
-  },
-  {
     "lpa": "Dover LPA",
     "site_count": 3,
     "registered_habitat_hectares": 71.16,
     "allocated_habitat_area": 5.67,
     "remaining_habitat_area": 65.49,
+    "utilisation_percent": 8
+  },
+  {
+    "lpa": "Shropshire LPA",
+    "site_count": 5,
+    "registered_habitat_hectares": 113.14,
+    "allocated_habitat_area": 9.07,
+    "remaining_habitat_area": 104.08,
     "utilisation_percent": 8
   },
   {
@@ -672,6 +688,14 @@
     "utilisation_percent": 4.9
   },
   {
+    "lpa": "Epping Forest LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 174.9,
+    "allocated_habitat_area": 8.46,
+    "remaining_habitat_area": 166.45,
+    "utilisation_percent": 4.8
+  },
+  {
     "lpa": "North Hertfordshire LPA",
     "site_count": 2,
     "registered_habitat_hectares": 36.07,
@@ -688,12 +712,12 @@
     "utilisation_percent": 4.6
   },
   {
-    "lpa": "Epping Forest LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 174.9,
-    "allocated_habitat_area": 8.06,
-    "remaining_habitat_area": 166.84,
-    "utilisation_percent": 4.6
+    "lpa": "East Lindsey LPA",
+    "site_count": 2,
+    "registered_habitat_hectares": 68.72,
+    "allocated_habitat_area": 3.07,
+    "remaining_habitat_area": 65.64,
+    "utilisation_percent": 4.5
   },
   {
     "lpa": "Amber Valley LPA",
@@ -701,14 +725,6 @@
     "registered_habitat_hectares": 60.73,
     "allocated_habitat_area": 2.74,
     "remaining_habitat_area": 58,
-    "utilisation_percent": 4.5
-  },
-  {
-    "lpa": "East Lindsey LPA",
-    "site_count": 2,
-    "registered_habitat_hectares": 68.72,
-    "allocated_habitat_area": 3.07,
-    "remaining_habitat_area": 65.64,
     "utilisation_percent": 4.5
   },
   {
@@ -776,22 +792,6 @@
     "utilisation_percent": 3.1
   },
   {
-    "lpa": "St Albans LPA",
-    "site_count": 2,
-    "registered_habitat_hectares": 25.62,
-    "allocated_habitat_area": 0.74,
-    "remaining_habitat_area": 24.88,
-    "utilisation_percent": 2.9
-  },
-  {
-    "lpa": "Plymouth LPA",
-    "site_count": 2,
-    "registered_habitat_hectares": 39.51,
-    "allocated_habitat_area": 1.15,
-    "remaining_habitat_area": 38.36,
-    "utilisation_percent": 2.9
-  },
-  {
     "lpa": "Cherwell LPA",
     "site_count": 3,
     "registered_habitat_hectares": 58.11,
@@ -803,25 +803,33 @@
     "lpa": "Breckland LPA",
     "site_count": 3,
     "registered_habitat_hectares": 380.68,
-    "allocated_habitat_area": 10.98,
-    "remaining_habitat_area": 369.71,
+    "allocated_habitat_area": 10.99,
+    "remaining_habitat_area": 369.7,
+    "utilisation_percent": 2.9
+  },
+  {
+    "lpa": "Plymouth LPA",
+    "site_count": 2,
+    "registered_habitat_hectares": 39.51,
+    "allocated_habitat_area": 1.15,
+    "remaining_habitat_area": 38.36,
     "utilisation_percent": 2.9
   },
   {
     "lpa": "West Berkshire LPA",
     "site_count": 2,
     "registered_habitat_hectares": 165.75,
-    "allocated_habitat_area": 4.67,
-    "remaining_habitat_area": 161.08,
-    "utilisation_percent": 2.8
+    "allocated_habitat_area": 4.82,
+    "remaining_habitat_area": 160.94,
+    "utilisation_percent": 2.9
   },
   {
-    "lpa": "Wiltshire LPA",
-    "site_count": 11,
-    "registered_habitat_hectares": 320.3,
-    "allocated_habitat_area": 8.22,
-    "remaining_habitat_area": 312.08,
-    "utilisation_percent": 2.6
+    "lpa": "St Albans LPA",
+    "site_count": 2,
+    "registered_habitat_hectares": 25.62,
+    "allocated_habitat_area": 0.75,
+    "remaining_habitat_area": 24.87,
+    "utilisation_percent": 2.9
   },
   {
     "lpa": "Mole Valley LPA",
@@ -829,6 +837,14 @@
     "registered_habitat_hectares": 25.76,
     "allocated_habitat_area": 0.67,
     "remaining_habitat_area": 25.08,
+    "utilisation_percent": 2.6
+  },
+  {
+    "lpa": "Wiltshire LPA",
+    "site_count": 11,
+    "registered_habitat_hectares": 320.3,
+    "allocated_habitat_area": 8.28,
+    "remaining_habitat_area": 312.02,
     "utilisation_percent": 2.6
   },
   {
@@ -867,9 +883,9 @@
     "lpa": "Selby LPA",
     "site_count": 2,
     "registered_habitat_hectares": 176.4,
-    "allocated_habitat_area": 3.91,
-    "remaining_habitat_area": 172.48,
-    "utilisation_percent": 2.2
+    "allocated_habitat_area": 4.05,
+    "remaining_habitat_area": 172.34,
+    "utilisation_percent": 2.3
   },
   {
     "lpa": "South Hams LPA",
@@ -904,14 +920,6 @@
     "utilisation_percent": 1.9
   },
   {
-    "lpa": "King’s Lynn and West Norfolk LPA",
-    "site_count": 5,
-    "registered_habitat_hectares": 250.69,
-    "allocated_habitat_area": 4.57,
-    "remaining_habitat_area": 246.12,
-    "utilisation_percent": 1.8
-  },
-  {
     "lpa": "Bath and North East Somerset LPA",
     "site_count": 3,
     "registered_habitat_hectares": 157.68,
@@ -920,19 +928,27 @@
     "utilisation_percent": 1.8
   },
   {
-    "lpa": "Broadland LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 4.38,
-    "allocated_habitat_area": 0.07,
-    "remaining_habitat_area": 4.31,
+    "lpa": "King’s Lynn and West Norfolk LPA",
+    "site_count": 5,
+    "registered_habitat_hectares": 250.69,
+    "allocated_habitat_area": 4.57,
+    "remaining_habitat_area": 246.12,
+    "utilisation_percent": 1.8
+  },
+  {
+    "lpa": "Sevenoaks LPA",
+    "site_count": 3,
+    "registered_habitat_hectares": 40.89,
+    "allocated_habitat_area": 0.64,
+    "remaining_habitat_area": 40.25,
     "utilisation_percent": 1.6
   },
   {
-    "lpa": "Somerset West and Taunton LPA",
-    "site_count": 7,
-    "registered_habitat_hectares": 135.93,
-    "allocated_habitat_area": 1.99,
-    "remaining_habitat_area": 133.94,
+    "lpa": "South Kesteven LPA",
+    "site_count": 3,
+    "registered_habitat_hectares": 286.47,
+    "allocated_habitat_area": 4.28,
+    "remaining_habitat_area": 282.19,
     "utilisation_percent": 1.5
   },
   {
@@ -944,11 +960,11 @@
     "utilisation_percent": 1.5
   },
   {
-    "lpa": "South Kesteven LPA",
-    "site_count": 3,
-    "registered_habitat_hectares": 286.47,
-    "allocated_habitat_area": 4.28,
-    "remaining_habitat_area": 282.19,
+    "lpa": "Somerset West and Taunton LPA",
+    "site_count": 7,
+    "registered_habitat_hectares": 135.93,
+    "allocated_habitat_area": 1.99,
+    "remaining_habitat_area": 133.94,
     "utilisation_percent": 1.5
   },
   {
@@ -960,27 +976,11 @@
     "utilisation_percent": 1.5
   },
   {
-    "lpa": "Leeds LPA",
-    "site_count": 4,
-    "registered_habitat_hectares": 81.69,
-    "allocated_habitat_area": 1.21,
-    "remaining_habitat_area": 80.48,
-    "utilisation_percent": 1.5
-  },
-  {
-    "lpa": "Sevenoaks LPA",
-    "site_count": 3,
-    "registered_habitat_hectares": 40.89,
-    "allocated_habitat_area": 0.56,
-    "remaining_habitat_area": 40.33,
-    "utilisation_percent": 1.4
-  },
-  {
-    "lpa": "Cornwall LPA",
+    "lpa": "Peak District National Park LPA",
     "site_count": 5,
-    "registered_habitat_hectares": 310.45,
-    "allocated_habitat_area": 4.07,
-    "remaining_habitat_area": 306.38,
+    "registered_habitat_hectares": 40.66,
+    "allocated_habitat_area": 0.53,
+    "remaining_habitat_area": 40.14,
     "utilisation_percent": 1.3
   },
   {
@@ -992,6 +992,22 @@
     "utilisation_percent": 1.3
   },
   {
+    "lpa": "Leeds LPA",
+    "site_count": 5,
+    "registered_habitat_hectares": 92.69,
+    "allocated_habitat_area": 1.21,
+    "remaining_habitat_area": 91.47,
+    "utilisation_percent": 1.3
+  },
+  {
+    "lpa": "Cornwall LPA",
+    "site_count": 5,
+    "registered_habitat_hectares": 310.45,
+    "allocated_habitat_area": 4.07,
+    "remaining_habitat_area": 306.38,
+    "utilisation_percent": 1.3
+  },
+  {
     "lpa": "Mendip LPA",
     "site_count": 3,
     "registered_habitat_hectares": 69.83,
@@ -1000,17 +1016,9 @@
     "utilisation_percent": 1.2
   },
   {
-    "lpa": "Peak District National Park LPA",
-    "site_count": 5,
-    "registered_habitat_hectares": 40.66,
-    "allocated_habitat_area": 0.46,
-    "remaining_habitat_area": 40.2,
-    "utilisation_percent": 1.1
-  },
-  {
     "lpa": "Chichester LPA",
     "site_count": 2,
-    "registered_habitat_hectares": 21.99,
+    "registered_habitat_hectares": 22,
     "allocated_habitat_area": 0.23,
     "remaining_habitat_area": 21.77,
     "utilisation_percent": 1
@@ -1032,12 +1040,28 @@
     "utilisation_percent": 0.8
   },
   {
+    "lpa": "Stroud LPA",
+    "site_count": 3,
+    "registered_habitat_hectares": 98.34,
+    "allocated_habitat_area": 0.7,
+    "remaining_habitat_area": 97.64,
+    "utilisation_percent": 0.7
+  },
+  {
     "lpa": "Dacorum LPA",
     "site_count": 3,
     "registered_habitat_hectares": 112.7,
     "allocated_habitat_area": 0.74,
     "remaining_habitat_area": 111.96,
     "utilisation_percent": 0.7
+  },
+  {
+    "lpa": "Maldon LPA",
+    "site_count": 2,
+    "registered_habitat_hectares": 76.61,
+    "allocated_habitat_area": 0.45,
+    "remaining_habitat_area": 76.16,
+    "utilisation_percent": 0.6
   },
   {
     "lpa": "Ribble Valley LPA",
@@ -1056,20 +1080,12 @@
     "utilisation_percent": 0.6
   },
   {
-    "lpa": "Maldon LPA",
-    "site_count": 2,
-    "registered_habitat_hectares": 76.61,
-    "allocated_habitat_area": 0.45,
-    "remaining_habitat_area": 76.16,
-    "utilisation_percent": 0.6
-  },
-  {
     "lpa": "East Northamptonshire LPA",
-    "site_count": 4,
-    "registered_habitat_hectares": 194.94,
+    "site_count": 5,
+    "registered_habitat_hectares": 262.04,
     "allocated_habitat_area": 1.22,
-    "remaining_habitat_area": 193.72,
-    "utilisation_percent": 0.6
+    "remaining_habitat_area": 260.82,
+    "utilisation_percent": 0.5
   },
   {
     "lpa": "Rushcliffe LPA",
@@ -1088,27 +1104,11 @@
     "utilisation_percent": 0.4
   },
   {
-    "lpa": "Stroud LPA",
-    "site_count": 3,
-    "registered_habitat_hectares": 98.34,
-    "allocated_habitat_area": 0.42,
-    "remaining_habitat_area": 97.93,
-    "utilisation_percent": 0.4
-  },
-  {
-    "lpa": "West Suffolk LPA",
+    "lpa": "Bury LPA",
     "site_count": 1,
-    "registered_habitat_hectares": 22.32,
-    "allocated_habitat_area": 0.06,
-    "remaining_habitat_area": 22.26,
-    "utilisation_percent": 0.3
-  },
-  {
-    "lpa": "Colchester LPA",
-    "site_count": 5,
-    "registered_habitat_hectares": 182.34,
-    "allocated_habitat_area": 0.62,
-    "remaining_habitat_area": 181.72,
+    "registered_habitat_hectares": 32.78,
+    "allocated_habitat_area": 0.1,
+    "remaining_habitat_area": 32.68,
     "utilisation_percent": 0.3
   },
   {
@@ -1120,11 +1120,27 @@
     "utilisation_percent": 0.3
   },
   {
+    "lpa": "West Suffolk LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 22.32,
+    "allocated_habitat_area": 0.06,
+    "remaining_habitat_area": 22.26,
+    "utilisation_percent": 0.3
+  },
+  {
     "lpa": "Chelmsford LPA",
     "site_count": 2,
     "registered_habitat_hectares": 38.74,
     "allocated_habitat_area": 0.11,
     "remaining_habitat_area": 38.63,
+    "utilisation_percent": 0.3
+  },
+  {
+    "lpa": "Colchester LPA",
+    "site_count": 5,
+    "registered_habitat_hectares": 182.34,
+    "allocated_habitat_area": 0.62,
+    "remaining_habitat_area": 181.72,
     "utilisation_percent": 0.3
   },
   {
@@ -1136,28 +1152,12 @@
     "utilisation_percent": 0.3
   },
   {
-    "lpa": "Bury LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 32.78,
-    "allocated_habitat_area": 0.1,
-    "remaining_habitat_area": 32.68,
-    "utilisation_percent": 0.3
-  },
-  {
     "lpa": "Guildford LPA",
     "site_count": 1,
     "registered_habitat_hectares": 25.11,
     "allocated_habitat_area": 0.05,
     "remaining_habitat_area": 25.07,
     "utilisation_percent": 0.2
-  },
-  {
-    "lpa": "Exmoor National Park LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 27.32,
-    "allocated_habitat_area": 0.04,
-    "remaining_habitat_area": 27.28,
-    "utilisation_percent": 0.1
   },
   {
     "lpa": "South Gloucestershire LPA",
@@ -1168,11 +1168,179 @@
     "utilisation_percent": 0.1
   },
   {
+    "lpa": "Exmoor National Park LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 27.32,
+    "allocated_habitat_area": 0.04,
+    "remaining_habitat_area": 27.28,
+    "utilisation_percent": 0.1
+  },
+  {
+    "lpa": "Isles of Scilly LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 1.57,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 1.57,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Cotswold LPA",
+    "site_count": 5,
+    "registered_habitat_hectares": 143.8,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 143.8,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Charnwood LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 28.77,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 28.77,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Thanet LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 8.43,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 8.43,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "South Bucks LPA",
+    "site_count": 2,
+    "registered_habitat_hectares": 6.89,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 6.89,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Kingston upon Thames LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 1.05,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 1.05,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Swindon LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 58.84,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 58.84,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "New Forest LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 9.6,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 9.6,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Warrington LPA",
+    "site_count": 2,
+    "registered_habitat_hectares": 12.18,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 12.18,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Bracknell Forest LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 0.47,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 0.47,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Sedgemoor LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 0.88,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 0.88,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Eden LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 29.65,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 29.65,
+    "utilisation_percent": 0
+  },
+  {
     "lpa": "Peterborough LPA",
     "site_count": 2,
     "registered_habitat_hectares": 80.62,
     "allocated_habitat_area": 0,
     "remaining_habitat_area": 80.62,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Bexley LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 43.82,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 43.82,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Babergh LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 76.26,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 76.26,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Horsham LPA",
+    "site_count": 3,
+    "registered_habitat_hectares": 56.43,
+    "allocated_habitat_area": 0.02,
+    "remaining_habitat_area": 56.41,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Brentwood LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 19.66,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 19.66,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Basildon LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 21.9,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 21.9,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Lake District National Park LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 12.98,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 12.98,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Arun LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 143.8,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 143.8,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Melton LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 15.66,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 15.66,
     "utilisation_percent": 0
   },
   {
@@ -1192,35 +1360,11 @@
     "utilisation_percent": 0
   },
   {
-    "lpa": "Melton LPA",
+    "lpa": "Tunbridge Wells LPA",
     "site_count": 1,
-    "registered_habitat_hectares": 15.66,
+    "registered_habitat_hectares": 8.08,
     "allocated_habitat_area": 0,
-    "remaining_habitat_area": 15.66,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Sedgemoor LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 0.88,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 0.88,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Tewkesbury LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 60.34,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 60.34,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Warrington LPA",
-    "site_count": 2,
-    "registered_habitat_hectares": 12.18,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 12.18,
+    "remaining_habitat_area": 8.08,
     "utilisation_percent": 0
   },
   {
@@ -1232,83 +1376,11 @@
     "utilisation_percent": 0
   },
   {
-    "lpa": "Barrow-in-Furness LPA",
+    "lpa": "Rugby LPA",
     "site_count": 1,
-    "registered_habitat_hectares": 9.36,
+    "registered_habitat_hectares": 38.33,
     "allocated_habitat_area": 0,
-    "remaining_habitat_area": 9.36,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Kingston upon Thames LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 1.05,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 1.05,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Horsham LPA",
-    "site_count": 3,
-    "registered_habitat_hectares": 56.43,
-    "allocated_habitat_area": 0.02,
-    "remaining_habitat_area": 56.41,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Medway LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 7.52,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 7.52,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Tameside LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 11.22,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 11.22,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Bracknell Forest LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 0.47,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 0.47,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Cotswold LPA",
-    "site_count": 5,
-    "registered_habitat_hectares": 143.8,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 143.8,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Swindon LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 58.84,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 58.84,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Isles of Scilly LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 1.57,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 1.57,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Brentwood LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 19.66,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 19.66,
+    "remaining_habitat_area": 38.33,
     "utilisation_percent": 0
   },
   {
@@ -1320,91 +1392,19 @@
     "utilisation_percent": 0
   },
   {
-    "lpa": "Arun LPA",
+    "lpa": "Tewkesbury LPA",
     "site_count": 1,
-    "registered_habitat_hectares": 143.8,
+    "registered_habitat_hectares": 60.34,
     "allocated_habitat_area": 0,
-    "remaining_habitat_area": 143.8,
+    "remaining_habitat_area": 60.34,
     "utilisation_percent": 0
   },
   {
-    "lpa": "Bexley LPA",
+    "lpa": "Tameside LPA",
     "site_count": 1,
-    "registered_habitat_hectares": 43.82,
+    "registered_habitat_hectares": 11.22,
     "allocated_habitat_area": 0,
-    "remaining_habitat_area": 43.82,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Tunbridge Wells LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 8.08,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 8.08,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "South Bucks LPA",
-    "site_count": 2,
-    "registered_habitat_hectares": 6.89,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 6.89,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Charnwood LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 28.77,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 28.77,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "New Forest LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 9.6,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 9.6,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Lake District National Park LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 12.98,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 12.98,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Thanet LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 8.43,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 8.43,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Rugby LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 38.33,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 38.33,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Basildon LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 21.9,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 21.9,
-    "utilisation_percent": 0
-  },
-  {
-    "lpa": "Babergh LPA",
-    "site_count": 1,
-    "registered_habitat_hectares": 76.26,
-    "allocated_habitat_area": 0,
-    "remaining_habitat_area": 76.26,
+    "remaining_habitat_area": 11.22,
     "utilisation_percent": 0
   },
   {
@@ -1416,11 +1416,19 @@
     "utilisation_percent": 0
   },
   {
-    "lpa": "Eden LPA",
+    "lpa": "Medway LPA",
     "site_count": 1,
-    "registered_habitat_hectares": 29.65,
+    "registered_habitat_hectares": 7.52,
     "allocated_habitat_area": 0,
-    "remaining_habitat_area": 29.65,
+    "remaining_habitat_area": 7.52,
+    "utilisation_percent": 0
+  },
+  {
+    "lpa": "Barrow-in-Furness LPA",
+    "site_count": 1,
+    "registered_habitat_hectares": 9.36,
+    "allocated_habitat_area": 0,
+    "remaining_habitat_area": 9.36,
     "utilisation_percent": 0
   }
 ]
