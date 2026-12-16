@@ -7034,7 +7034,7 @@
     "authority": "RSK Biocensus Limited",
     "sizeHa": 66.6,
     "first_seen_date": "2026-12-15",
-    "record_status": "new",
+    "record_status": "existing",
     "remaining": [
       {
         "habitat": "Grassland - Other neutral grassland",
@@ -15869,7 +15869,7 @@
     "authority": "Northumberland LPA",
     "sizeHa": 6.79,
     "first_seen_date": "2026-12-15",
-    "record_status": "new",
+    "record_status": "existing",
     "remaining": [
       {
         "habitat": "Grassland - Lowland meadows",
@@ -29197,7 +29197,7 @@
     "authority": "Mid Suffolk LPA",
     "sizeHa": 0.16,
     "first_seen_date": "2026-12-15",
-    "record_status": "new",
+    "record_status": "existing",
     "remaining": []
   },
   {
@@ -30329,7 +30329,7 @@
     "authority": "The Land Trust",
     "sizeHa": 25.13,
     "first_seen_date": "2026-12-15",
-    "record_status": "new",
+    "record_status": "existing",
     "remaining": [
       {
         "habitat": "Grassland - Other neutral grassland",
