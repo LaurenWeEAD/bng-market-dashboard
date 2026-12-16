@@ -1,11 +1,20 @@
 [
   {
-    "code": "BGS-241126003",
+    "code": "BGS-231126002",
     "title": "Biodiversity gain site",
-    "lpa": "East Northamptonshire LPA",
+    "lpa": "West Lancashire LPA",
     "nca": "",
-    "lnrs": "North Northamptonshire",
-    "gainSiteSizeHa": 66.6,
+    "lnrs": "Lancashire",
+    "gainSiteSizeHa": 45.02,
+    "first_seen_date": "2026-12-16"
+  },
+  {
+    "code": "BGS-161126002",
+    "title": "Biodiversity gain site",
+    "lpa": "Leeds LPA",
+    "nca": "",
+    "lnrs": "West Yorkshire",
+    "gainSiteSizeHa": 25.13,
     "first_seen_date": "2026-12-15"
   },
   {
@@ -27,12 +36,12 @@
     "first_seen_date": "2026-12-15"
   },
   {
-    "code": "BGS-161126002",
+    "code": "BGS-241126003",
     "title": "Biodiversity gain site",
-    "lpa": "Leeds LPA",
+    "lpa": "East Northamptonshire LPA",
     "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 25.13,
+    "lnrs": "North Northamptonshire",
+    "gainSiteSizeHa": 66.6,
     "first_seen_date": "2026-12-15"
   },
   {
@@ -45,21 +54,21 @@
     "first_seen_date": "2026-12-11"
   },
   {
-    "code": "BGS-131126001",
-    "title": "Biodiversity gain site",
-    "lpa": "Surrey Heath LPA",
-    "nca": "",
-    "lnrs": "Surrey",
-    "gainSiteSizeHa": 1.84,
-    "first_seen_date": "2026-12-11"
-  },
-  {
     "code": "BGS-231126001",
     "title": "Biodiversity gain site",
     "lpa": "County Durham LPA",
     "nca": "",
     "lnrs": "County Durham",
     "gainSiteSizeHa": 6.04,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-191126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Rugby LPA",
+    "nca": "",
+    "lnrs": "Warwickshire",
+    "gainSiteSizeHa": 38.35,
     "first_seen_date": "2026-12-11"
   },
   {
@@ -81,22 +90,13 @@
     "first_seen_date": "2026-12-11"
   },
   {
-    "code": "BGS-191126001",
+    "code": "BGS-131126001",
     "title": "Biodiversity gain site",
-    "lpa": "Rugby LPA",
+    "lpa": "Surrey Heath LPA",
     "nca": "",
-    "lnrs": "Warwickshire",
-    "gainSiteSizeHa": 38.35,
+    "lnrs": "Surrey",
+    "gainSiteSizeHa": 1.84,
     "first_seen_date": "2026-12-11"
-  },
-  {
-    "code": "BGS-211026001",
-    "title": "Biodiversity gain site",
-    "lpa": "Central Bedfordshire LPA",
-    "nca": "",
-    "lnrs": "Bedfordshire",
-    "gainSiteSizeHa": 47.75,
-    "first_seen_date": "2026-12-08"
   },
   {
     "code": "BGS-201126001",
@@ -105,6 +105,15 @@
     "nca": "",
     "lnrs": "Tees Valley",
     "gainSiteSizeHa": 16.5,
+    "first_seen_date": "2026-12-08"
+  },
+  {
+    "code": "BGS-211026001",
+    "title": "Biodiversity gain site",
+    "lpa": "Central Bedfordshire LPA",
+    "nca": "",
+    "lnrs": "Bedfordshire",
+    "gainSiteSizeHa": 47.75,
     "first_seen_date": "2026-12-08"
   },
   {
@@ -180,12 +189,12 @@
     "first_seen_date": "2026-11-20"
   },
   {
-    "code": "BGS-031126001",
+    "code": "BGS-201026001",
     "title": "Biodiversity gain site",
-    "lpa": "Chichester LPA",
+    "lpa": "Wakefield LPA",
     "nca": "",
-    "lnrs": "West Sussex",
-    "gainSiteSizeHa": 3.08,
+    "lnrs": "West Yorkshire",
+    "gainSiteSizeHa": 9.78,
     "first_seen_date": "2026-11-19"
   },
   {
@@ -198,30 +207,21 @@
     "first_seen_date": "2026-11-19"
   },
   {
-    "code": "BGS-201026001",
+    "code": "BGS-031126001",
     "title": "Biodiversity gain site",
-    "lpa": "Wakefield LPA",
+    "lpa": "Chichester LPA",
     "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 9.78,
+    "lnrs": "West Sussex",
+    "gainSiteSizeHa": 3.08,
     "first_seen_date": "2026-11-19"
   },
   {
-    "code": "BGS-280826002",
+    "code": "BGS-180925001",
     "title": "Biodiversity gain site",
-    "lpa": "Leeds LPA",
+    "lpa": "Dorset LPA",
     "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 17.3,
-    "first_seen_date": "2026-11-16"
-  },
-  {
-    "code": "BGS-281124001",
-    "title": "Biodiversity gain site",
-    "lpa": "Bath and North East Somerset LPA",
-    "nca": "",
-    "lnrs": "West of England",
-    "gainSiteSizeHa": 70,
+    "lnrs": "Dorset",
+    "gainSiteSizeHa": 66,
     "first_seen_date": "2026-11-16"
   }
 ]
