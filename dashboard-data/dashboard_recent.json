@@ -1,5 +1,14 @@
 [
   {
+    "code": "BGS-081026002",
+    "title": "Biodiversity gain site",
+    "lpa": "Guildford LPA",
+    "nca": "",
+    "lnrs": "Surrey",
+    "gainSiteSizeHa": 46.5,
+    "first_seen_date": "2026-12-17"
+  },
+  {
     "code": "BGS-231126002",
     "title": "Biodiversity gain site",
     "lpa": "West Lancashire LPA",
@@ -9,21 +18,21 @@
     "first_seen_date": "2026-12-16"
   },
   {
-    "code": "BGS-161126002",
-    "title": "Biodiversity gain site",
-    "lpa": "Leeds LPA",
-    "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 25.13,
-    "first_seen_date": "2026-12-15"
-  },
-  {
     "code": "BGS-120926001",
     "title": "Biodiversity gain site",
     "lpa": "Northumberland LPA",
     "nca": "",
     "lnrs": "North of Tyne",
     "gainSiteSizeHa": 6.79,
+    "first_seen_date": "2026-12-15"
+  },
+  {
+    "code": "BGS-161126002",
+    "title": "Biodiversity gain site",
+    "lpa": "Leeds LPA",
+    "nca": "",
+    "lnrs": "West Yorkshire",
+    "gainSiteSizeHa": 25.13,
     "first_seen_date": "2026-12-15"
   },
   {
@@ -45,12 +54,39 @@
     "first_seen_date": "2026-12-15"
   },
   {
+    "code": "BGS-210726001",
+    "title": "Biodiversity gain site",
+    "lpa": "South Hams LPA",
+    "nca": "",
+    "lnrs": "Devon",
+    "gainSiteSizeHa": 17.64,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-131126001",
+    "title": "Biodiversity gain site",
+    "lpa": "Surrey Heath LPA",
+    "nca": "",
+    "lnrs": "Surrey",
+    "gainSiteSizeHa": 1.84,
+    "first_seen_date": "2026-12-11"
+  },
+  {
     "code": "BGS-171026001",
     "title": "Biodiversity gain site",
     "lpa": "Mendip LPA",
     "nca": "",
     "lnrs": "Somerset",
     "gainSiteSizeHa": 40.19,
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "code": "BGS-241126002",
+    "title": "Biodiversity gain site",
+    "lpa": "Wiltshire LPA",
+    "nca": "",
+    "lnrs": "Wiltshire and Swindon",
+    "gainSiteSizeHa": 36,
     "first_seen_date": "2026-12-11"
   },
   {
@@ -72,31 +108,13 @@
     "first_seen_date": "2026-12-11"
   },
   {
-    "code": "BGS-241126002",
+    "code": "BGS-211026001",
     "title": "Biodiversity gain site",
-    "lpa": "Wiltshire LPA",
+    "lpa": "Central Bedfordshire LPA",
     "nca": "",
-    "lnrs": "Wiltshire and Swindon",
-    "gainSiteSizeHa": 36,
-    "first_seen_date": "2026-12-11"
-  },
-  {
-    "code": "BGS-210726001",
-    "title": "Biodiversity gain site",
-    "lpa": "South Hams LPA",
-    "nca": "",
-    "lnrs": "Devon",
-    "gainSiteSizeHa": 17.64,
-    "first_seen_date": "2026-12-11"
-  },
-  {
-    "code": "BGS-131126001",
-    "title": "Biodiversity gain site",
-    "lpa": "Surrey Heath LPA",
-    "nca": "",
-    "lnrs": "Surrey",
-    "gainSiteSizeHa": 1.84,
-    "first_seen_date": "2026-12-11"
+    "lnrs": "Bedfordshire",
+    "gainSiteSizeHa": 47.75,
+    "first_seen_date": "2026-12-08"
   },
   {
     "code": "BGS-201126001",
@@ -105,15 +123,6 @@
     "nca": "",
     "lnrs": "Tees Valley",
     "gainSiteSizeHa": 16.5,
-    "first_seen_date": "2026-12-08"
-  },
-  {
-    "code": "BGS-211026001",
-    "title": "Biodiversity gain site",
-    "lpa": "Central Bedfordshire LPA",
-    "nca": "",
-    "lnrs": "Bedfordshire",
-    "gainSiteSizeHa": 47.75,
     "first_seen_date": "2026-12-08"
   },
   {
@@ -189,12 +198,12 @@
     "first_seen_date": "2026-11-20"
   },
   {
-    "code": "BGS-201026001",
+    "code": "BGS-031126001",
     "title": "Biodiversity gain site",
-    "lpa": "Wakefield LPA",
+    "lpa": "Chichester LPA",
     "nca": "",
-    "lnrs": "West Yorkshire",
-    "gainSiteSizeHa": 9.78,
+    "lnrs": "West Sussex",
+    "gainSiteSizeHa": 3.08,
     "first_seen_date": "2026-11-19"
   },
   {
@@ -207,21 +216,12 @@
     "first_seen_date": "2026-11-19"
   },
   {
-    "code": "BGS-031126001",
+    "code": "BGS-201026001",
     "title": "Biodiversity gain site",
-    "lpa": "Chichester LPA",
+    "lpa": "Wakefield LPA",
     "nca": "",
-    "lnrs": "West Sussex",
-    "gainSiteSizeHa": 3.08,
+    "lnrs": "West Yorkshire",
+    "gainSiteSizeHa": 9.78,
     "first_seen_date": "2026-11-19"
-  },
-  {
-    "code": "BGS-180925001",
-    "title": "Biodiversity gain site",
-    "lpa": "Dorset LPA",
-    "nca": "",
-    "lnrs": "Dorset",
-    "gainSiteSizeHa": 66,
-    "first_seen_date": "2026-11-16"
   }
 ]

@@ -2,17 +2,17 @@
   {
     "group": "Individual Trees",
     "registered_extent": 66.14,
-    "allocated_extent": 11.64,
-    "available_extent": 54.5,
-    "allocated_units": 213.33,
-    "utilisation_percent": 17.6
+    "allocated_extent": 11.73,
+    "available_extent": 54.41,
+    "allocated_units": 220.23,
+    "utilisation_percent": 17.7
   },
   {
     "group": "Lakes and Ponds",
-    "registered_extent": 72.18,
-    "allocated_extent": 8.93,
+    "registered_extent": 72.2,
+    "allocated_extent": 8.95,
     "available_extent": 63.25,
-    "allocated_units": 389.55,
+    "allocated_units": 396.45,
     "utilisation_percent": 12.4
   },
   {
@@ -33,42 +33,42 @@
   },
   {
     "group": "Watercourse",
-    "registered_extent": 114.32,
+    "registered_extent": 114.73,
     "allocated_extent": 11.74,
-    "available_extent": 102.58,
+    "available_extent": 102.99,
     "allocated_units": 30.6,
-    "utilisation_percent": 10.3
+    "utilisation_percent": 10.2
   },
   {
     "group": "Grassland",
-    "registered_extent": 8591.38,
-    "allocated_extent": 750.11,
-    "available_extent": 7841.27,
-    "allocated_units": 4020.98,
+    "registered_extent": 8631.2,
+    "allocated_extent": 751.5,
+    "available_extent": 7879.7,
+    "allocated_units": 4032.69,
     "utilisation_percent": 8.7
   },
   {
     "group": "Heathland and Shrub",
     "registered_extent": 1518.91,
-    "allocated_extent": 114.63,
-    "available_extent": 1404.28,
-    "allocated_units": 1724.74,
-    "utilisation_percent": 7.5
+    "allocated_extent": 115.15,
+    "available_extent": 1403.76,
+    "allocated_units": 1734.84,
+    "utilisation_percent": 7.6
   },
   {
     "group": "Woodland and Forest",
-    "registered_extent": 1414.62,
+    "registered_extent": 1419.91,
     "allocated_extent": 81.37,
-    "available_extent": 1333.25,
+    "available_extent": 1338.54,
     "allocated_units": 557.37,
-    "utilisation_percent": 5.8
+    "utilisation_percent": 5.7
   },
   {
     "group": "Hedgerow",
-    "registered_extent": 447.81,
-    "allocated_extent": 14.26,
-    "available_extent": 433.55,
-    "allocated_units": 77.77,
+    "registered_extent": 448.83,
+    "allocated_extent": 14.32,
+    "available_extent": 434.51,
+    "allocated_units": 78.02,
     "utilisation_percent": 3.2
   },
   {
